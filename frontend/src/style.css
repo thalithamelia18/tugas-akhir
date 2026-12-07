@@ -1,0 +1,79 @@
+:root {
+  --langit: #2b2554;
+  --latar: #efebff;
+  --aksen: #ff5c8a;
+  --harga: #8a6500;
+  --teks: #231f3d;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, sans-serif;
+  background: var(--latar);
+  color: var(--teks);
+  line-height: 1.5;
+}
+
+.header {
+  background: var(--langit);
+  color: #fff;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.header h1 { font-size: 1.6rem; }
+.saldo strong { color: #ffd966; }
+
+.hero { max-width: 720px; margin: 0 auto; padding: 48px 24px 24px; text-align: center; }
+.hero h2 { font-size: clamp(1.8rem, 5vw, 2.8rem); line-height: 1.2; margin-bottom: 12px; }
+
+main { max-width: 1000px; margin: 0 auto; padding: 24px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.kartu {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.kartu .ikon { font-size: 3.5rem; }
+.kartu .deskripsi { flex-grow: 1; font-size: 0.95rem; }
+.kartu .harga { font-weight: 700; font-size: 1.15rem; color: var(--harga); }
+
+.kartu button {
+  background: var(--aksen);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 20px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.kartu button:hover { filter: brightness(0.92); }
+
+.pesan-status { text-align: center; padding: 24px; }
+
+.pesan {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  background: var(--langit);
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 12px;
+  max-width: 90%;
+}
